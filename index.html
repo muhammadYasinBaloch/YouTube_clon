@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="./styl.css ">
+</head>
+<body>
+
+
+<header class="header">
+    <div class="header-left">
+        <button class="menu-btn"><i class="fas fa-bars"></i></button>
+        <div class="logo-area">
+            <svg viewBox="0 0 90 20" fill="none">
+                <rect x="0" y="0" width="28" height="20" rx="4" fill="#FF0000"/>
+                <polygon points="11,4 11,16 21,10" fill="#fff"/>
+                <text x="32" y="15" fill="#fff" font-size="14" font-weight="700" font-family="Roboto">YouTube</text>
+            </svg>
+            <span class="country-code">PK</span>
+        </div>
+    </div>
+    <div class="search-area">
+        <div class="search-box">
+            <input type="text" placeholder="Search" autocomplete="off">
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        <button class="voice-btn"><i class="fas fa-microphone"></i></button>
+    </div>
+    <div class="header-right">
+        <div style="position:relative">
+            <button class="upload-btn"><i class="fas fa-plus"></i></button>
+            <div class="create-menu">
+                <div class="create-item"><i class="fas fa-video"></i> Upload video</div>
+                <div class="create-item"><i class="fas fa-broadcast-tower"></i> Go live</div>
+                <div class="create-item"><i class="fas fa-pen"></i> Create post</div>
+            </div>
+        </div>
+        <div style="position:relative">
+            <button class="icon-btn notif-btn">
+                <i class="fas fa-bell"></i>
+                <span class="notif-badge">9+</span>
+            </button>
+            <div class="notif-dropdown">
+                <div class="notif-header">
+                    <span>Notifications</span>
+                    <button class="notif-settings">Mark all as read</button>
+                </div>
+                <div class="notif-item">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch1/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Traversy Media</b> uploaded: Build A Password Generator with React JS</div><div class="notif-time">2 hours ago</div></div>
+                    <div class="notif-dot"></div>
+                </div>
+                <div class="notif-item">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch2/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Netflix</b> uploaded: La Casa De Papel - Season 5 Official Trailer</div><div class="notif-time">5 hours ago</div></div>
+                    <div class="notif-dot"></div>
+                </div>
+                <div class="notif-item">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch3/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Elon Musk Zone</b> uploaded: Elon Musk's Ultimate Advice for Success</div><div class="notif-time">1 day ago</div></div>
+                    <div class="notif-dot"></div>
+                </div>
+                <div class="notif-item read">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch4/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Fireship</b> uploaded: God-Tier Developer Roadmap 2025</div><div class="notif-time">2 days ago</div></div>
+                </div>
+                <div class="notif-item read">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch5/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Programming with Mosh</b> uploaded: Python Tutorial for Beginners</div><div class="notif-time">3 days ago</div></div>
+                </div>
+                <div class="notif-item read">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch6/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>The Coding Train</b> uploaded: Fractal Trees with Recursion</div><div class="notif-time">4 days ago</div></div>
+                </div>
+                <div class="notif-item read">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch7/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Lofi Girl</b> is live: Lofi Hip Hop Radio</div><div class="notif-time">5 days ago</div></div>
+                </div>
+                <div class="notif-item read">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch8/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>Dream</b> uploaded: Minecraft But Everything is Random</div><div class="notif-time">1 week ago</div></div>
+                </div>
+                <div class="notif-item read">
+                    <div class="notif-avatar"><img src="https://picsum.photos/seed/ch9/80/80.jpg" alt=""></div>
+                    <div><div class="notif-text"><b>TechCrunch</b> uploaded: AI Achieves Human-Level Reasoning</div><div class="notif-time">1 week ago</div></div>
+                </div>
+            </div>
+        </div>
+        <button class="avatar-btn">A</button>
+    </div>
+</header>
+
+
+<div class="overlay"></div>
+
+
+<nav class="sidebar">
+    <div class="sidebar-item active"><i class="fas fa-house sidebar-icon"></i><span class="sidebar-label">Home</span></div>
+    <div class="sidebar-item"><i class="fas fa-bolt sidebar-icon"></i><span class="sidebar-label">Shorts</span></div>
+    <div class="sidebar-item"><i class="fas fa-compact-disc sidebar-icon"></i><span class="sidebar-label">Subscriptions</span></div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-item"><i class="fas fa-user sidebar-icon"></i><span class="sidebar-label">You</span><i class="fas fa-chevron-right sidebar-chevron" style="margin-left:auto;font-size:12px;color:#aaa"></i></div>
+    <div class="sidebar-item"><i class="fas fa-clock-rotate-left sidebar-icon"></i><span class="sidebar-label">History</span></div>
+    <div class="sidebar-item"><i class="fas fa-list sidebar-icon"></i><span class="sidebar-label">Playlists</span></div>
+    <div class="sidebar-item"><i class="fas fa-clock sidebar-icon"></i><span class="sidebar-label">Watch later</span></div>
+    <div class="sidebar-item"><i class="fas fa-thumbs-up sidebar-icon"></i><span class="sidebar-label">Liked videos</span></div>
+    <div class="sidebar-divider"></div>
+    
+   
+</nav>
+
+
+<main class="main-content">
+    <div class="home-page" id="homePage">
+
+        <div class="chips-bar">
+            <button class="chip active">All</button>
+            <button class="chip">Music</button>
+            <button class="chip">Programming</button>
+            <button class="chip">Movies</button>
+            <button class="chip">Live</button>
+            <button class="chip">Gaming</button>
+            <button class="chip">News</button>
+            <button class="chip">JavaScript</button>
+            <button class="chip">React</button>
+            <button class="chip">Python</button>
+            <button class="chip">Web Development</button>
+             <button class="chip">Motivation</button>
+            <button class="chip">Netflix</button>
+            
+        </div>
+
+        <div class="video-grid">
+
+            <!-- Video 1 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/code1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">12:34</span>
+                    <div class="progress-bar" style="width:65%"></div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch5/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">Top 5 Programming Languages to Learn in 2025</div>
+                        <div class="video-channel">Programming with Mosh <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">10M views · 3 months ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/react1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://media.w3.org/2010/05/bunny/trailer.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">28:15</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch1/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">Build A Password Generator with React JS - Full Tutorial</div>
+                        <div class="video-channel">Traversy Media <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">850K views · 2 weeks ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/heist1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">3:22</span>
+                    <div class="progress-bar" style="width:100%;background:#aaa"></div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch2/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">La Casa De Papel - Season 5 Official Trailer | Netflix</div>
+                        <div class="video-channel">Netflix <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">32M views · 6 months ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 4 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/musk1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">15:47</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch3/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">Elon Musk's Ultimate Advice for Success - Motivational Speech</div>
+                        <div class="video-channel">Elon Musk Zone</div>
+                        <div class="video-stats">5.2M views · 1 year ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 5 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/dev1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">10:08</span>
+                    <div class="progress-bar" style="width:30%"></div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch4/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">God-Tier Developer Roadmap 2025</div>
+                        <div class="video-channel">Fireship <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">2.1M views · 8 months ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 6 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/js1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://media.w3.org/2010/05/bunny/trailer.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">12:00:14</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch5/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">JavaScript Tutorial for Beginners - Full Course in 12 Hours</div>
+                        <div class="video-channel">Programming with Mosh <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">18M views · 2 years ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 7 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/heist2/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">22:36</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch2/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">Money Heist - Best Moments Season 4 | La Casa De Papel</div>
+                        <div class="video-channel">Netflix <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">14M views · 1 year ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 8 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/musk2/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">11:23</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch3/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">Why Elon Musk Says This Is The Most Dangerous Thing In The World</div>
+                        <div class="video-channel">Elon Musk Zone</div>
+                        <div class="video-stats">3.8M views · 9 months ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 9 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/react2/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://media.w3.org/2010/05/sintel/trailer.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">1:48:42</span>
+                    <div class="progress-bar" style="width:45%"></div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch1/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">React JS Crash Course 2025 - Tutorial for Beginners</div>
+                        <div class="video-channel">Traversy Media <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">4.5M views · 1 year ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 10 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/ai1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://media.w3.org/2010/05/bunny/trailer.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">8:55</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch4/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">I Replaced My Entire Backend with AI and It Works</div>
+                        <div class="video-channel">Fireship <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">1.2M views · 3 weeks ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+            <!-- Video 11 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/py1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">1:00:06</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch5/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">Python for Beginners - Learn Python in 1 Hour</div>
+                        <div class="video-channel">Programming with Mosh <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">22M views · 3 years ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+          
+            <!-- Video 12 -->
+            <div class="video-card">
+                <div class="thumbnail">
+                    <video poster="https://picsum.photos/seed/gta1/640/360.jpg" preload="none" controls playsinline>
+                        <source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">
+                    </video>
+                    <span class="duration-badge">18:32</span>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar"><img src="https://picsum.photos/seed/ch10/72/72.jpg" alt="" loading="lazy"></div>
+                    <div class="video-meta">
+                        <div class="video-title">GTA 6 Trailer Analysis - Every Detail You Missed</div>
+                        <div class="video-channel">GameSpot <i class="fas fa-circle-check verified-badge"></i></div>
+                        <div class="video-stats">15M views · 2 months ago</div>
+                    </div>
+                    <button class="three-dots"><i class="fas fa-ellipsis-vertical"></i></button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+
+
+</body>
+</html>
